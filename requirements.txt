@@ -1,2 +1,4 @@
 pytest
 gradio
+voyageai
+semantic_text_splitter
